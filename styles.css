@@ -315,6 +315,48 @@ a {
   width: min(236px, 68vw);
 }
 
+.store-soon {
+  display: flex;
+  flex-direction: column;
+  align-items: flex-start;
+  gap: 0.45rem;
+  max-width: 18.5rem;
+}
+
+.store-soon--lg {
+  align-items: center;
+  max-width: 22rem;
+}
+
+.btn-store--soon {
+  pointer-events: none;
+  cursor: default;
+  opacity: 0.55;
+  filter: grayscale(0.35);
+}
+
+.btn-store--soon:hover {
+  transform: none;
+  opacity: 0.55;
+  filter: grayscale(0.35);
+}
+
+.store-soon__text {
+  margin: 0;
+  padding: 0.55rem 0.75rem;
+  border-radius: 12px;
+  border: 1.4px solid var(--gold-mid);
+  background: rgba(255, 241, 201, 0.72);
+  color: var(--ink);
+  font-size: 0.92rem;
+  line-height: 1.4;
+  text-align: left;
+}
+
+.store-soon--lg .store-soon__text {
+  text-align: center;
+}
+
 .download {
   text-align: center;
   padding-bottom: 2rem;

@@ -86,16 +86,7 @@
   }
 
   function openNative(kind) {
-    if (kind === 'play' && isAndroid()) {
-      window.location.href = PLAY_INTENT;
-      setTimeout(function () {
-        try {
-          window.location.href = PLAY_MARKET;
-        } catch (e) {}
-      }, 400);
-      setTimeout(function () {
-        window.location.href = PLAY_HTTPS;
-      }, 1200);
+    if (kind === 'play') {
       return true;
     }
     if (kind === 'ios' && isIOS()) {
@@ -114,6 +105,11 @@
     var a = t.closest('a');
     var c = matchCounter(a);
     if (!c) return;
+
+    if (c.kind === 'play') {
+      if (ev.type === 'click') ev.preventDefault();
+      return;
+    }
 
     if (a.getAttribute('data-hit-sent') !== '1') {
       a.setAttribute('data-hit-sent', '1');
