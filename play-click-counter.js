@@ -25,8 +25,8 @@
   var counters = [
     {
       hitClass: 'js-play-hit',
-      hitUrl: 'https://abacus.jasoncameron.dev/hit/empresshelper/playclicks',
-      getUrl: 'https://abacus.jasoncameron.dev/get/empresshelper/playclicks',
+      hitUrl: 'https://abacus.jasoncameron.dev/hit/empresshelper/playclicks2',
+      getUrl: 'https://abacus.jasoncameron.dev/get/empresshelper/playclicks2',
       badgeId: 'play-stats-badge',
       valueId: 'play-stats-value',
       title: 'Тапы по кнопке Google Play',
@@ -34,8 +34,8 @@
     },
     {
       hitClass: 'js-appstore-hit',
-      hitUrl: 'https://abacus.jasoncameron.dev/hit/empresshelper/appstoreclicks',
-      getUrl: 'https://abacus.jasoncameron.dev/get/empresshelper/appstoreclicks',
+      hitUrl: 'https://abacus.jasoncameron.dev/hit/empresshelper/appstoreclicks2',
+      getUrl: 'https://abacus.jasoncameron.dev/get/empresshelper/appstoreclicks2',
       badgeId: 'appstore-stats-badge',
       valueId: 'appstore-stats-value',
       title: 'Тапы по кнопке App Store',
